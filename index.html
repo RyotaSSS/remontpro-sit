@@ -1,0 +1,449 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#ffffff" />
+    <title>Ремонт квартир — минимализм, качество, сроки</title>
+    <meta
+      name="description"
+      content="Строительная компания по ремонту квартир: услуги, портфолио, цены и контакты. Закажите ремонт — мы свяжемся с вами."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Перейти к содержимому</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#top" aria-label="На главную">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span class="brand-name">RemontPro</span>
+        </a>
+
+        <nav class="nav" aria-label="Основная навигация">
+          <a class="nav-link" href="#services">Услуги</a>
+          <a class="nav-link" href="#portfolio">Портфолио</a>
+          <a class="nav-link" href="#prices">Цены</a>
+          <a class="nav-link" href="#contacts">Контакты</a>
+        </nav>
+
+        <div class="header-actions">
+          <button class="btn btn-accent btn-order" type="button" data-order-open>
+            Заказать
+          </button>
+          <button class="burger" type="button" aria-label="Открыть меню" data-burger aria-expanded="false">
+            <span class="burger-lines" aria-hidden="true"></span>
+          </button>
+        </div>
+      </div>
+
+      <div class="mobile-nav" data-mobile-nav hidden>
+        <div class="container mobile-nav-inner">
+          <a class="mobile-nav-link" href="#services" data-mobile-link>Услуги</a>
+          <a class="mobile-nav-link" href="#portfolio" data-mobile-link>Портфолио</a>
+          <a class="mobile-nav-link" href="#prices" data-mobile-link>Цены</a>
+          <a class="mobile-nav-link" href="#contacts" data-mobile-link>Контакты</a>
+          <button class="btn btn-accent btn-order" type="button" data-order-open-mobile>
+            Заказать
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <section id="top" class="hero">
+        <div class="container hero-inner">
+          <div class="hero-copy reveal">
+            <div class="pill">Ремонт квартир под ключ</div>
+            <h1 class="h1">
+              Делаем красиво, аккуратно и в срок.
+              <span class="accent">Минимализм</span> в деталях.
+            </h1>
+            <p class="lead">
+              План работ, смета, контроль качества и коммуникация на каждом этапе.
+              Оценим ваш проект и предложим лучший вариант.
+            </p>
+            <div class="hero-cta">
+              <button class="btn btn-accent btn-order" type="button" data-order-open>
+                Заказать консультацию
+              </button>
+              <a class="btn btn-ghost" href="#portfolio" data-scroll>
+                Смотреть портфолио
+              </a>
+            </div>
+            <div class="hero-stats" aria-label="Ключевые показатели">
+              <div class="stat">
+                <div class="stat-value">От 30 дней</div>
+                <div class="stat-label">сроки по типовым проектам</div>
+              </div>
+              <div class="stat">
+                <div class="stat-value">Фикс-смета</div>
+                <div class="stat-label">без “сюрпризов”</div>
+              </div>
+              <div class="stat">
+                <div class="stat-value">Гарантия</div>
+                <div class="stat-label">на выполненные работы</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-card reveal" aria-hidden="true">
+            <div class="hero-card-top">
+              <div class="hero-card-title">Быстрый расчет</div>
+              <div class="hero-card-sub">Оставьте контакты — ответим в течение дня</div>
+            </div>
+            <div class="hero-card-form">
+              <label class="field">
+                <span class="field-label">Имя</span>
+                <input type="text" name="quickName" placeholder="Иван" autocomplete="name" />
+              </label>
+              <label class="field">
+                <span class="field-label">Телефон</span>
+                <input type="tel" name="quickPhone" placeholder="+7 (___) ___-__-__" autocomplete="tel" />
+              </label>
+              <button class="btn btn-accent" type="button" data-order-open>
+                Заказать
+              </button>
+              <div class="hint">Нажимая “Заказать”, вы соглашаетесь на обработку данных.</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="services" class="section">
+        <div class="container">
+          <div class="section-head reveal">
+            <h2 class="h2">Услуги</h2>
+            <p class="section-sub">
+              Подбираем решения под ваш формат: от косметики до капитального ремонта.
+            </p>
+          </div>
+
+          <div class="grid-3">
+            <article class="card reveal">
+              <div class="card-icon" aria-hidden="true">
+                <span>01</span>
+              </div>
+              <h3 class="h3">Косметический ремонт</h3>
+              <p class="muted">
+                Освежение стен/потолков, замена отделки, обновление электрики и сантехники по необходимости.
+              </p>
+            </article>
+            <article class="card reveal">
+              <div class="card-icon" aria-hidden="true">
+                <span>02</span>
+              </div>
+              <h3 class="h3">Капитальный ремонт</h3>
+              <p class="muted">
+                Демонтаж, выравнивание, инженерные сети, чистовая отделка, согласование этапов.
+              </p>
+            </article>
+            <article class="card reveal">
+              <div class="card-icon" aria-hidden="true">
+                <span>03</span>
+              </div>
+              <h3 class="h3">Дизайн и комплектация</h3>
+              <p class="muted">
+                Подбор материалов и дизайн-решений в минималистичном стиле, помощь с закупками.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="portfolio" class="section section-alt">
+        <div class="container">
+          <div class="section-head reveal">
+            <h2 class="h2">Портфолио</h2>
+            <p class="section-sub">Несколько примеров работ. Цена указана за типовой проект.</p>
+          </div>
+
+          <div class="grid-2">
+            <article class="project-card reveal">
+              <div class="project-media">
+                <img
+                  src="assets/projects/project-1.svg"
+                  width="900"
+                  height="560"
+                  alt="Проект: светлая студия с кухней"
+                  loading="lazy"
+                />
+              </div>
+              <div class="project-body">
+                <div class="project-top">
+                  <h3 class="h3">Светлая студия</h3>
+                  <div class="project-price">от 690 000 ₽</div>
+                </div>
+                <p class="muted">
+                  Минимализм, светлые фасады, ровные стены, акцентный свет и аккуратные детали.
+                </p>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <div class="project-media">
+                <img
+                  src="assets/projects/project-2.svg"
+                  width="900"
+                  height="560"
+                  alt="Проект: двухкомнатная квартира в серых тонах"
+                  loading="lazy"
+                />
+              </div>
+              <div class="project-body">
+                <div class="project-top">
+                  <h3 class="h3">Двушка в серых тонах</h3>
+                  <div class="project-price">от 1 150 000 ₽</div>
+                </div>
+                <p class="muted">
+                  Выравнивание, инженерия, чистовая отделка и продуманная подсветка зон.
+                </p>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <div class="project-media">
+                <img
+                  src="assets/projects/project-3.svg"
+                  width="900"
+                  height="560"
+                  alt="Проект: кухня-гостиная с тёплым акцентом"
+                  loading="lazy"
+                />
+              </div>
+              <div class="project-body">
+                <div class="project-top">
+                  <h3 class="h3">Кухня-гостиная</h3>
+                  <div class="project-price">от 890 000 ₽</div>
+                </div>
+                <p class="muted">
+                  Теплая гамма, практичные материалы, скрытая техника и лаконичная планировка.
+                </p>
+              </div>
+            </article>
+
+            <article class="project-card reveal">
+              <div class="project-media">
+                <img
+                  src="assets/projects/project-4.svg"
+                  width="900"
+                  height="560"
+                  alt="Проект: капитальный ремонт с перепланировкой"
+                  loading="lazy"
+                />
+              </div>
+              <div class="project-body">
+                <div class="project-top">
+                  <h3 class="h3">Капитальный ремонт</h3>
+                  <div class="project-price">от 1 650 000 ₽</div>
+                </div>
+                <p class="muted">
+                  Полный цикл: демонтаж, инженерия, выравнивание, чистовая отделка.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="prices" class="section">
+        <div class="container">
+          <div class="section-head reveal">
+            <h2 class="h2">Цены</h2>
+            <p class="section-sub">
+              Примерные диапазоны по типовым решениям. Точную стоимость скажем после короткого брифинга.
+            </p>
+          </div>
+
+          <div class="prices-grid reveal">
+            <div class="price-card">
+              <div class="price-top">
+                <h3 class="h3">Косметический</h3>
+                <div class="price-value">от 6 500 ₽/м²</div>
+              </div>
+              <ul class="list">
+                <li>Подготовка и выравнивание по факту</li>
+                <li>Отделка стен/потолков</li>
+                <li>Базовые работы по электрике</li>
+              </ul>
+              <button class="btn btn-ghost btn-order" type="button" data-order-open>
+                Заказать
+              </button>
+            </div>
+
+            <div class="price-card">
+              <div class="price-top">
+                <h3 class="h3">Капитальный</h3>
+                <div class="price-value">от 10 500 ₽/м²</div>
+              </div>
+              <ul class="list">
+                <li>Демонтаж, инженерные сети</li>
+                <li>Стяжка/выравнивание поверхностей</li>
+                <li>Чистовая отделка</li>
+              </ul>
+              <button class="btn btn-ghost btn-order" type="button" data-order-open>
+                Заказать
+              </button>
+            </div>
+
+            <div class="price-card price-accent">
+              <div class="price-top">
+                <div class="tag">Хит</div>
+                <h3 class="h3">Под ключ (с материалами)</h3>
+                <div class="price-value">от 12 900 ₽/м²</div>
+              </div>
+              <ul class="list">
+                <li>Подбор и закупка материалов</li>
+                <li>Логистика и складской контроль</li>
+                <li>Единый подрядчик</li>
+              </ul>
+              <button class="btn btn-accent btn-order" type="button" data-order-open>
+                Заказать
+              </button>
+            </div>
+          </div>
+
+          <div class="prices-note reveal">
+            Стоимость зависит от состояния квартиры, площади, сложности инженерии и выбранных материалов.
+            После осмотра сформируем прозрачную смету.
+          </div>
+        </div>
+      </section>
+
+      <section id="contacts" class="section section-alt">
+        <div class="container contacts-grid">
+          <div class="contacts-left reveal">
+            <h2 class="h2">Контакты</h2>
+            <p class="section-sub">
+              Напишите или позвоните. Мы уточним детали и подготовим план работ.
+            </p>
+
+            <div class="contact-items">
+              <div class="contact-item">
+                <div class="contact-label">Телефон</div>
+                <a class="contact-link" href="tel:+79990000000">+7 (999) 000-00-00</a>
+              </div>
+              <div class="contact-item">
+                <div class="contact-label">Почта</div>
+                <a class="contact-link" href="mailto:info@remontpro.ru">info@remontpro.ru</a>
+              </div>
+              <div class="contact-item">
+                <div class="contact-label">Адрес</div>
+                <div class="muted">Москва и область (работаем по выезду)</div>
+              </div>
+            </div>
+
+            <div class="contacts-actions">
+              <button class="btn btn-accent btn-order" type="button" data-order-open>
+                Оставить заявку
+              </button>
+              <a class="btn btn-ghost" href="#prices" data-scroll>
+                Посмотреть цены
+              </a>
+            </div>
+          </div>
+
+          <form class="contact-form reveal" data-contact-form>
+            <div class="form-head">
+              <div class="form-title">Быстрая заявка</div>
+              <div class="form-sub">Ответим в течение дня</div>
+            </div>
+
+            <div class="form-grid">
+              <label class="field">
+                <span class="field-label">Имя</span>
+                <input type="text" name="name" placeholder="Ваше имя" autocomplete="name" required />
+              </label>
+              <label class="field">
+                <span class="field-label">Телефон</span>
+                <input type="tel" name="phone" placeholder="+7 (___) ___-__-__" autocomplete="tel" required />
+              </label>
+              <label class="field form-wide">
+                <span class="field-label">Что нужно сделать?</span>
+                <select name="service" required>
+                  <option value="" selected disabled>Выберите услугу</option>
+                  <option>Косметический ремонт</option>
+                  <option>Капитальный ремонт</option>
+                  <option>Дизайн и комплектация</option>
+                </select>
+              </label>
+              <label class="field form-wide">
+                <span class="field-label">Комментарий</span>
+                <textarea name="message" rows="4" placeholder="Площадь, сроки, пожелания..."></textarea>
+              </label>
+            </div>
+
+            <button class="btn btn-accent" type="submit">
+              Отправить
+            </button>
+            <div class="form-note">
+              Нажимая “Отправить”, вы соглашаетесь на обработку данных.
+            </div>
+            <div class="form-status" role="status" aria-live="polite" hidden></div>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <div class="footer-left">
+          <div class="footer-brand">
+            <span class="brand-mark" aria-hidden="true"></span>
+            <span>RemontPro</span>
+          </div>
+          <div class="muted">Ремонт квартир под ключ. Минимализм и контроль качества.</div>
+        </div>
+        <div class="footer-right">
+          <div class="muted">© <span id="year"></span> RemontPro</div>
+          <a class="footer-link" href="#top" data-scroll>Наверх</a>
+        </div>
+      </div>
+    </footer>
+
+    <div class="modal-overlay" data-modal-overlay hidden>
+      <div class="modal" role="dialog" aria-modal="true" aria-label="Заказ ремонта">
+        <button class="modal-close" type="button" aria-label="Закрыть" data-modal-close>
+          <span aria-hidden="true">×</span>
+        </button>
+        <div class="modal-head">
+          <div class="modal-title">Заказать ремонт</div>
+          <div class="modal-sub">Оставьте контакт — мы уточним детали</div>
+        </div>
+
+        <form class="modal-form" data-modal-form novalidate>
+          <div class="modal-grid">
+            <label class="field">
+              <span class="field-label">Имя</span>
+              <input type="text" name="mName" placeholder="Иван" autocomplete="name" required />
+            </label>
+            <label class="field">
+              <span class="field-label">Телефон</span>
+              <input type="tel" name="mPhone" placeholder="+7 (___) ___-__-__" autocomplete="tel" required />
+            </label>
+            <label class="field form-wide">
+              <span class="field-label">Услуга</span>
+              <select name="mService" required>
+                <option value="" selected disabled>Выберите услугу</option>
+                <option>Косметический ремонт</option>
+                <option>Капитальный ремонт</option>
+                <option>Дизайн и комплектация</option>
+              </select>
+            </label>
+            <label class="field form-wide">
+              <span class="field-label">Комментарий</span>
+              <textarea name="mMessage" rows="4" placeholder="Площадь, сроки, пожелания..."></textarea>
+            </label>
+          </div>
+          <button class="btn btn-accent" type="submit">Отправить</button>
+          <div class="modal-note">Без обработки платежей. Мы просто свяжемся с вами.</div>
+          <div class="modal-status" role="status" aria-live="polite" hidden></div>
+        </form>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+
